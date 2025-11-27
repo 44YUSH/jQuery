@@ -45,3 +45,33 @@
 // $("button").click(function(){
 //     $("p").css("color", "black");
 // });
+
+//.............................................
+// ADDING & REMOVING ELEMENTS WITH jQUERY :
+
+
+// $("h1").before("<button>before</button>"); 
+// $("h1").after("<button>after</button>");
+// $("h1").append("<button>append</button>");
+// $("h1").prepend("<button>prepend</button>");
+
+// $("button").remove(); //removes every button
+
+//.............................................
+// WEBSITE ANIMATIONS : 
+
+// Hide the Paragraph.
+// $(".hideShow").on("click", function(){
+//     $("p").toggle();
+// });
+
+// Fade In & Out :
+//FADE OUT
+// $(".fade").on("click", function(){
+//     $("h1").fadeOut();
+// });
+
+// FADE IN 
+// $(".fade").on("click", function(){
+//     $("h1").fadeIn();
+// });
