@@ -75,3 +75,36 @@
 // $(".fade").on("click", function(){
 //     $("h1").fadeIn();
 // });
+
+// SLIDE UP & DOWN : 
+// SLIDE UP 
+// $(".slide").on("click", function(){
+//     $("h1").slideUp();
+// });
+
+// // SLIDE DOWN
+// $(".slide").on("click", function(){
+//     $("h1").slideDown();
+// });
+
+// SLIDE TOGGLE 
+// $(".slide").on("click", function(){
+//     $("h1").slideToggle();
+// });
+
+// GRADUAL ANIMATION:
+// Opacity 
+// * NOTE : Use { } for numeric values like opacity , margin , border , etc. (NOT - color)
+// $(".animate").on("click", function(){
+//     $("h1").animate({opacity : 0.5}); // use { } braces.
+// });
+
+// MARGIN
+// $(".animate").on("click", function(){
+//     $("h1").animate({margin : 10}); // use { } braces.
+// });
+
+// MERGE ANIMATIONS:
+// $(".animate").on("click", function(){
+//     $("h1").slideUp().slideDown().animate({margin : 100}); // use { } braces.
+// });
