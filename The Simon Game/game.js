@@ -9,6 +9,9 @@ var colors = ["red", "blue", "green", "yellow"];
     $(".btn").click(function(){
         var userChosenColor = $(this).attr("id");
         userClickedPattern.push(userChosenColor);
+
+        // 5.i
+        playSound(userChosenColor);
     });
 
 var gamePattern = [];
@@ -19,6 +22,13 @@ function nextSequence(){
 
     // 3.
     $("#" + randomChosenColor).fadeIn(100).fadeOut(100).fadeIn(100);
+    
+    // 5. iii
+    playSound(randomChosenColor);
+}
+
+// 5.ii
+function playSound(name){
     var sound = new Audio("sounds/" + randomChosenColor + ".mp3");
     sound.play();
 }
