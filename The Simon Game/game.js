@@ -22,7 +22,7 @@ function nextSequence(){
 
     // 3.
     $("#" + randomChosenColor).fadeIn(100).fadeOut(100).fadeIn(100);
-    
+
     // 5. iii
     playSound(randomChosenColor);
 }
@@ -31,4 +31,9 @@ function nextSequence(){
 function playSound(name){
     var sound = new Audio("sounds/" + randomChosenColor + ".mp3");
     sound.play();
+}
+
+// 6.
+function animatePress(currentColor){
+    
 }
